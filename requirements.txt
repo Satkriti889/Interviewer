@@ -1,0 +1,6 @@
+google-generativeai
+SpeechRecognition
+openai-whisper
+pyttsx3
+keyboard
+python-dotenv
